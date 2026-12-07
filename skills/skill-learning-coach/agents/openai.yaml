@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用技能学习教练"
+  short_description: "从真实目标和当前水平出发，一次一题学技能并验证迁移能力"
+  default_prompt: "用 $skill-learning-coach 帮我学习一项技能，从已有进度或一道摸底题开始。"
