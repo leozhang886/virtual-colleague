@@ -1,0 +1,4 @@
+interface:
+  display_name: "计算机网络学习教练"
+  short_description: "按一个知识点和一道题推进，用真实证据练习家庭与办公网络排障"
+  default_prompt: "用 $network-learning-coach 延续我的计算机网络学习，从一道排障练习开始。"
